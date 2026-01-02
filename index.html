@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Small Question</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Audio -->
+  <audio id="music">
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Experience -->
+  <div id="experience" class="state-idle">
+
+    <div class="intro">
+      <p class="line fade-in">I didn’t want to send this as a text</p>
+      <!-- <p class="hint">tap anywhere</p> -->
+    </div>
+
+    <div class="card hidden">
+      <p class="soft">
+        I know first dates can feel a little awkward<br>
+        So I’ll keep this simple
+      </p>
+
+      <h1 class="question">
+        Would you like to go out with me sometime?
+      </h1>
+
+      <div class="choices">
+        <button class="choice yes x">I thought you'd never ask</button>
+        <button class="choice yes y">Yes</button>
+        <button class="choice no" id="no">No</button>
+      </div>
+
+      <div class="response hidden">
+        <p>
+          That feels nice
+        </p>
+        <p class="final">I’m looking forward to it.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <canvas id="petals"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
